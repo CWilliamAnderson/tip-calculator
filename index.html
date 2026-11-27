@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Your capstone's name]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+  <h1>QuickTip</h1>
+  <p>An easy tip calculator that asks for the sub-total and tip percentage and calculates the tip  ammount and total amount for you</p>
+  <ul class="chat-log" id="chat-log" aria-live="polite"></ul>
+  <div class="subtotal">
+    <label for="subtotal">Sub-Total</label>
+    <input type="text" id="subtotal" name="subtotal" autocomplete="off" aria-describedby="subtotal-amount">
+    <span class="amount" id="subtotal-amount"></span>
+  </div>
+
+  <div class="tip-percent">
+    <label for="tip-percent">Tip Percentage</label>
+    <input type="text" id="tip-percent" name="tip-percent" autocomplete="off" aria-describedby="tip-percent-amount">
+    <span class="amount" id="tip-percent-amount"></span>
+  </div>
+
+  <div class="tip-amount">
+    <label for="tip-amount">Tip amount(calculated)</label>
+    <input type="text" id="tip-amount" name="tip-amount" autocomplete="off" aria-describedby="tip-amount">
+    <span class="amount" id="tip-amount"></span>
+  </div>
+
+  <div class="total">
+    <label for="total">Total(calculated)</label>
+    <input type="text" id="total" name="total" autocomplete="off" aria-describedby="total-amount">
+    <span class="amount" id="total-amount"></span>
+  </div>
+
+    <button type="button" id="calculate-button">Calculate</button>
+    </main>
+  <script src="script.js"></script>
+</body>
+</html>
