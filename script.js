@@ -11,6 +11,11 @@ const totalAmountOutput = document.querySelector("#total-amount");
 function calculate() {
 
   errorMessage.textContent =  "";
+  subtotalOutput.textContent =  "";
+  tipPercentOutput.textContent =  "";
+  tipAmountOutput.textContent =  "";
+  totalAmountOutput.textContent =  "";
+  
   
   if (subtotalInput.value === "") {
   errorMessage.textContent =  "Type an amount please.";
