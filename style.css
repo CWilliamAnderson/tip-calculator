@@ -4,13 +4,20 @@ html {
     url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/></svg>');
 }
 
+h1 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
 main { 
-  max-width: 720px; 
+  max-width: 500px; 
   margin: 0 auto; 
   display: grid;
   grid-template-columns: 1fr;
-     
+  
 }
+
 
 body { 
   color: #173449;
@@ -23,5 +30,35 @@ section {
   margin-bottom: 18px;
   padding: 8px 24px;
   border: 4px solid #0b6e6e;
-  border-radius: 12px
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+input
+{
+  max-width: 75px;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.subtotal,
+.tip-percent,
+.tip,
+.total
+{
+  width: 100%;
+  display: flex;
+  justify-content: right;
+}
+
+button {
+  background-color: #173449;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #FFFFFF;
+}
+
+.amount {
+  font-weight: bold;
 }
