@@ -1,4 +1,4 @@
-# [Project name]
+# QuickTip
 
 This is QuickTip, a simple tip calculator. It takes the subtotal amount, and the percent you want to tip, and provides the tip amount and final total.
 
