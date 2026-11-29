@@ -11,7 +11,7 @@ When calculating a tip, you don'twant to have to write down the tip amount then 
 You need nothing installed.
 
 1. Open the [live page]([your live address, which you add after turning on GitHub Pages]).
-2. You see a "Subtotal" input box and a "Tip Percentage" input box. Enter the dollar value of your check in the "Subtotal" box, and the percentage you would like to tip in the "Tip Percentage" box and click the  "Calculate" button
+2. You see a "Subtotal" input box and a "Tip Percentage" input box. Enter the dollar value of your check in the "Subtotal" box, and the percentage you would like to tip in the "Tip Percentage" box and click the  "Calculate" button, or hit "Enter" on your keyboard.
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
 
