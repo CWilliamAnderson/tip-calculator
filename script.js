@@ -62,4 +62,14 @@ function calculate() {
   
  
 }
-calculateButton.addEventListener("click", calculate); 
+calculateButton.addEventListener("click", calculate);
+subtotalInput.addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    calculate();
+  }
+});
+tipPercentInput.addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    calculate();
+  }
+});
