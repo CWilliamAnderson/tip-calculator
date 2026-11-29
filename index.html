@@ -9,7 +9,8 @@
   <body>
     <main>
   <h1>QuickTip</h1>
-  <p>An easy tip calculator that asks for the sub-total and tip percentage and calculates the tip  ammount and total amount for you</p>
+  <p>An easy tip calculator that asks for the sub-total and tip percentage and calculates the tip  ammount and total amount for you.</p>
+      <section>
   <div class="subtotal">
     <label for="subtotal">Subtotal $</label>
     <input type="text" id="subtotal" name="subtotal" autocomplete="off" aria-describedby="subtotal-amount">
@@ -20,13 +21,14 @@
     <input type="text" id="tip-percent" name="tip-percent" autocomplete="off" aria-describedby="tip-percent-amount">
   </div>
     <span class="error" id="error-message"></span>
+  </section>
   <section>   
   <div class="subtotal">
     <label>Subtotal $</label>
     <span class="amount" id="subtotal-output"></span>
   </div>
 
-  <div class="subtotal">
+  <div class="tip-percent">
     <label>Tip Percentage %</label>
     <span class="amount" id="tip-percent-output"></span>
   </div>
