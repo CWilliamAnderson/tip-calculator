@@ -43,6 +43,8 @@ Total(calculated) $
     -  I rejected the recommendation to eliminate decimal handling in the Tip Percentage field. Even though it is rare, a user might choose to us partial percentages here, and I wanted to account for it.
   -  The Coach answered CSS styling questions about alignment with recommendations to test display: slectors
     -  I reviewd both display: flex; and display: grid; for the elements in question and chose flex for my needs.
+  -  I asked the coach to review my code for an array that holds the last five calculations, and prints a record of them in the console.
+    -  The coach assisted me in the placement of my array and my for loop.
 
 ## What I would change next
 
